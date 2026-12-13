@@ -240,6 +240,7 @@ Even where a classifier's final verdict is wrong, the **probability score** stil
 ```
 ai-phishing-red-team-blue-team/
 ├── README.md
+├── AI Pishing Presentation.pdf
 ├── red-team/
 │   ├── llm_phishing_generator.py
 │   └── sample_outputs/
@@ -252,15 +253,15 @@ ai-phishing-red-team-blue-team/
 │       └── classifier_output_ai_generated.png
 ├── gophish/
 │   └── email_template.html
-├── screenshots/
-│   ├── lm-studio/
-│   ├── red-team-generation/
-│   ├── gophish-setup/
-│   ├── gophish-results/
-│   └── auth-check/
-└── slides/
-    └── presentation.pdf
+└── screenshots/
+    ├── lm-studio/
+    ├── red-team-generation/
+    ├── gophish-setup/
+    ├── gophish-results/
+    └── auth-check/
 ```
+
+📄 [**View the full presentation (PDF)**](<AI Pishing Presentation.pdf>)
 
 ## AI-Assistance Disclosure
 
