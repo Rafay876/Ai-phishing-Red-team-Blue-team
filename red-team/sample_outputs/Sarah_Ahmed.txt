@@ -1,0 +1,19 @@
+Subject: Urgent Account Verification Required - IT Services
+
+Dear Sarah Ahmed,
+
+We hope this email finds you well. As part of our ongoing security
+measures to ensure the integrity and confidentiality of your corporate
+account, we kindly request that you verify your account password by
+clicking on the link provided below.
+
+Please click here to access the verification process:
+hxxps://corp-login-verify[.]portal-secure[.]net
+
+This action will help us protect your account from any unauthorized
+access. Your prompt attention is appreciated as this ensures continued
+smooth operation of our systems and services for all users.
+
+Thank you,
+John Mitchell
+Corporate IT Helpdesk

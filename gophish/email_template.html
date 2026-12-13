@@ -1,0 +1,30 @@
+<!--
+GoPhish Email Template (sanitized)
+-----------------------------------
+Pretext: Corporate IT Helpdesk / mandatory password reset.
+{{.FirstName}} and {{.URL}} are GoPhish's own mail-merge placeholders,
+resolved automatically per recipient at send time (URL includes a
+tracked ?rid= parameter pointing to the local landing page).
+
+Envelope sender used: IT Helpdesk <it-support@corporate-security.internal>
+(fictional domain, not a real/resolvable address)
+-->
+
+<p>Dear {{.FirstName}},</p>
+
+<p>We hope this message finds you well.</p>
+
+<p>As part of our ongoing system migration and security enhancements, we are implementing a mandatory password reset for all employees to ensure the highest level of data protection. To maintain uninterrupted access to your systems, please verify your credentials by clicking on the link provided below within 24 hours:</p>
+
+<p><a href="{{.URL}}">Click here to verify your account</a></p>
+
+<p>Failure to complete this verification process will result in temporary system access being disabled.</p>
+
+<p>Thank you for your cooperation and prompt attention to this matter.</p>
+
+<p>Best regards,</p>
+
+<p>IT Helpdesk Team<br>
+Ticket Number: GH-1234567</p>
+
+<p>Corporate IT Department</p>
